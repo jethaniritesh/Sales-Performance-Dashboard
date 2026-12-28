@@ -34,6 +34,9 @@ This dashboard helps identify sales trends, operational gaps, overdue receivable
 ## Dashboard Preview
 ![Sales Performance Dashboard](Screenshot%202026-12-28%20183747.png)
 
+## Dashboard Walkthrough Video
+[▶ Watch Dashboard Video](Screen%20Recording%202026-12-18%20093913.mp4)
+
 ## Developed By
 Ritesh Jethani
 MIS Executive | Data Analyst
