@@ -31,6 +31,9 @@ This dashboard helps identify sales trends, operational gaps, overdue receivable
 ## Project File
 [Download Excel Dashboard](Sales_Dashboard.xlsx)
 
+## Dashboard Preview
+![Sales Performance Dashboard](Screenshot%202026-12-28%20183747.png)
+
 ## Developed By
 Ritesh Jethani
 MIS Executive | Data Analyst
